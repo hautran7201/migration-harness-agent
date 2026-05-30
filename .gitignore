@@ -39,3 +39,15 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# Playwright test results
+playwright-report/
+test-results/
+test-results*/
+
+# IDE files
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
