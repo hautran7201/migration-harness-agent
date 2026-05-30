@@ -9,8 +9,7 @@
     "discountPercentage": 8,
     "description": "The most powerful iPhone ever. A17 Pro chip, 48MP camera system with 5x optical zoom, titanium design, and all-day battery life.",
     "images": [
-      "https://store.storeimages.cdn-apple.com/4982/as-images.apple.com/is/iphone-15-pro-max-black-titanium-select?wid=940&hei=1112&fmt=png-alpha&.v=1693330039000",
-      "https://store.storeimages.cdn-apple.com/4982/as-images.apple.com/is/iphone-15-pro-max-blue-titanium-select?wid=940&hei=1112&fmt=png-alpha&.v=1693330037000"
+      "https://cdn2.fptshop.com.vn/unsafe/750x0/filters:format(webp):quality(75)/2023_9_20_638307989548944936_iphone-15-promax-xanh-1.jpg"
     ],
     "specifications": {
       "display": "6.7\" Super Retina XDR OLED",
@@ -26,7 +25,12 @@
     "reviewCount": 3241,
     "inStock": true,
     "stockCount": 45,
-    "colors": ["Black Titanium", "White Titanium", "Blue Titanium", "Natural Titanium"],
+    "colors": [
+      "Black Titanium",
+      "White Titanium",
+      "Blue Titanium",
+      "Natural Titanium"
+    ],
     "featured": true,
     "categoryId": "flagship",
     "createdAt": "2024-09-12T10:00:00Z"
@@ -39,7 +43,7 @@
     "price": 799.99,
     "description": "Dynamic Island, 48MP camera, A16 Bionic chip. Beautifully designed with a tough glass back and aluminum design.",
     "images": [
-      "https://store.storeimages.cdn-apple.com/4982/as-images.apple.com/is/iphone-15-pink-select?wid=940&hei=1112&fmt=png-alpha&.v=1693330035000"
+      "https://cdn2.fptshop.com.vn/unsafe/750x0/filters:format(webp):quality(75)/iphone_15_slide_1_b36c304db8.jpg"
     ],
     "specifications": {
       "display": "6.1\" Super Retina XDR OLED",
@@ -55,7 +59,13 @@
     "reviewCount": 2156,
     "inStock": true,
     "stockCount": 78,
-    "colors": ["Pink", "Yellow", "Green", "Blue", "Black"],
+    "colors": [
+      "Pink",
+      "Yellow",
+      "Green",
+      "Blue",
+      "Black"
+    ],
     "featured": true,
     "categoryId": "flagship",
     "createdAt": "2024-09-12T10:00:00Z"
@@ -70,7 +80,7 @@
     "discountPercentage": 13,
     "description": "A15 Bionic chip, advanced camera system, and amazing battery life. The iPhone 14 is a powerhouse at a great value.",
     "images": [
-      "https://store.storeimages.cdn-apple.com/4982/as-images.apple.com/is/iphone-14-midnight-select?wid=940&hei=1112&fmt=png-alpha&.v=1668444802966"
+      "https://cdn2.fptshop.com.vn/unsafe/750x0/filters:format(webp):quality(75)/2022_11_30_638054092490170033_ip-14-xanh-1.jpg"
     ],
     "specifications": {
       "display": "6.1\" Super Retina XDR OLED",
@@ -86,7 +96,13 @@
     "reviewCount": 1892,
     "inStock": true,
     "stockCount": 56,
-    "colors": ["Midnight", "Starlight", "Blue", "Purple", "Product(RED)"],
+    "colors": [
+      "Midnight",
+      "Starlight",
+      "Blue",
+      "Purple",
+      "Product(RED)"
+    ],
     "featured": false,
     "categoryId": "midrange",
     "createdAt": "2023-09-07T10:00:00Z"
@@ -101,7 +117,7 @@
     "discountPercentage": 7,
     "description": "Galaxy AI is here. Built with titanium, Galaxy S24 Ultra features a flat display, 200MP camera, and the built-in S Pen.",
     "images": [
-      "https://images.samsung.com/is/image/samsung/p6pim/au/2401/gallery/au-galaxy-s24-s928-sm-s928bztgxsa-539130477?$650_519_PNG$"
+      "https://cdn2.fptshop.com.vn/unsafe/750x0/filters:format(webp):quality(75)/638421474673844014_samsung_galaxy_s24_ultra_7_5348976202.jpg"
     ],
     "specifications": {
       "display": "6.8\" Dynamic AMOLED 2X 120Hz",
@@ -117,7 +133,12 @@
     "reviewCount": 2987,
     "inStock": true,
     "stockCount": 34,
-    "colors": ["Titanium Gray", "Titanium Black", "Titanium Violet", "Titanium Yellow"],
+    "colors": [
+      "Titanium Gray",
+      "Titanium Black",
+      "Titanium Violet",
+      "Titanium Yellow"
+    ],
     "featured": true,
     "categoryId": "flagship",
     "createdAt": "2024-01-17T10:00:00Z"
@@ -130,7 +151,7 @@
     "price": 799.99,
     "description": "Experience Galaxy AI with the Galaxy S24. Powerful camera, vibrant display, and intelligent features that make everyday life easier.",
     "images": [
-      "https://images.samsung.com/is/image/samsung/p6pim/au/2401/gallery/au-galaxy-s24-s921-sm-s921bzbgxsa-539128329?$650_519_PNG$"
+      "https://cdn2.fptshop.com.vn/unsafe/750x0/filters:format(webp):quality(75)/samsung_galaxy_s24_1_dab0223655.jpg"
     ],
     "specifications": {
       "display": "6.2\" Dynamic AMOLED 2X 120Hz",
@@ -146,7 +167,12 @@
     "reviewCount": 1456,
     "inStock": true,
     "stockCount": 67,
-    "colors": ["Onyx Black", "Marble Gray", "Cobalt Violet", "Amber Yellow"],
+    "colors": [
+      "Onyx Black",
+      "Marble Gray",
+      "Cobalt Violet",
+      "Amber Yellow"
+    ],
     "featured": false,
     "categoryId": "flagship",
     "createdAt": "2024-01-17T10:00:00Z"
@@ -161,7 +187,7 @@
     "discountPercentage": 25,
     "description": "Nightography camera, Snapdragon 8 Gen 2 processor, and an eye-catching design. The Galaxy S23 is built for those who demand more.",
     "images": [
-      "https://images.samsung.com/is/image/samsung/p6pim/au/2302/gallery/au-galaxy-s23-s911-sm-s911bzwdxsa-533638463?$650_519_PNG$"
+      "https://cdn2.fptshop.com.vn/unsafe/750x0/filters:format(webp):quality(75)/638125732021532088_samsung_galaxy_s23_camera_13aa737d99.jpg"
     ],
     "specifications": {
       "display": "6.1\" Dynamic AMOLED 2X 120Hz",
@@ -177,7 +203,12 @@
     "reviewCount": 2341,
     "inStock": true,
     "stockCount": 89,
-    "colors": ["Phantom Black", "Cream", "Green", "Lavender"],
+    "colors": [
+      "Phantom Black",
+      "Cream",
+      "Green",
+      "Lavender"
+    ],
     "featured": false,
     "categoryId": "midrange",
     "createdAt": "2023-02-01T10:00:00Z"
@@ -190,7 +221,7 @@
     "price": 1799.99,
     "description": "The ultimate multitasking device unfolds to a 7.6-inch display. Enhanced with the Snapdragon 8 Gen 2 and a new hinge design.",
     "images": [
-      "https://images.samsung.com/is/image/samsung/p6pim/au/2307/gallery/au-galaxy-z-fold5-f946-sm-f946bzaexsa-537140865?$650_519_PNG$"
+      "https://cdn2.fptshop.com.vn/unsafe/750x0/filters:format(webp):quality(75)/638290127288249053_samsung_galaxy_z_fold5_5_d04bebe9cf.jpg"
     ],
     "specifications": {
       "display": "7.6\" Foldable Dynamic AMOLED 2X 120Hz",
@@ -206,7 +237,12 @@
     "reviewCount": 876,
     "inStock": true,
     "stockCount": 12,
-    "colors": ["Icy Blue", "Phantom Black", "Cream", "Gray"],
+    "colors": [
+      "Icy Blue",
+      "Phantom Black",
+      "Cream",
+      "Gray"
+    ],
     "featured": true,
     "categoryId": "premium",
     "createdAt": "2023-07-26T10:00:00Z"
@@ -221,7 +257,7 @@
     "discountPercentage": 9,
     "description": "Foldable compact design with a large 3.4-inch Flex Window. The Galaxy Z Flip 5 is style meets innovation.",
     "images": [
-      "https://images.samsung.com/is/image/samsung/p6pim/au/2307/gallery/au-galaxy-z-flip5-f731-sm-f731bzgcxsa-537142912?$650_519_PNG$"
+      "https://cdn2.fptshop.com.vn/unsafe/750x0/filters:format(webp):quality(75)/638290125097907734_samsung_galaxy_z_flip5_9_6499b93b2e.jpg"
     ],
     "specifications": {
       "display": "6.7\" Foldable Dynamic AMOLED 2X 120Hz",
@@ -237,7 +273,12 @@
     "reviewCount": 654,
     "inStock": true,
     "stockCount": 23,
-    "colors": ["Mint", "Graphite", "Cream", "Lavender"],
+    "colors": [
+      "Mint",
+      "Graphite",
+      "Cream",
+      "Lavender"
+    ],
     "featured": false,
     "categoryId": "premium",
     "createdAt": "2023-07-26T10:00:00Z"
@@ -250,7 +291,7 @@
     "price": 449.99,
     "description": "Awesome screen, awesome camera, awesome battery. The Galaxy A54 delivers premium features at an affordable price.",
     "images": [
-      "https://images.samsung.com/is/image/samsung/p6pim/au/2303/gallery/au-galaxy-a54-a546-sm-a546elbcxsa-534449119?$650_519_PNG$"
+      "https://cdn2.fptshop.com.vn/unsafe/750x0/filters:format(webp):quality(75)/samsung_galaxy_a54_5g_3_4cbd22b24c.jpg"
     ],
     "specifications": {
       "display": "6.4\" Super AMOLED 120Hz",
@@ -266,7 +307,11 @@
     "reviewCount": 1243,
     "inStock": true,
     "stockCount": 112,
-    "colors": ["Awesome Lime", "Awesome Graphite", "Awesome Violet"],
+    "colors": [
+      "Awesome Lime",
+      "Awesome Graphite",
+      "Awesome Violet"
+    ],
     "featured": false,
     "categoryId": "budget",
     "createdAt": "2023-03-15T10:00:00Z"
@@ -279,7 +324,7 @@
     "price": 899.99,
     "description": "Snapdragon 8 Gen 3, Leica optics, and 120W HyperCharge. Xiaomi 14 Pro redefines what a flagship can be.",
     "images": [
-      "https://i01.appmifile.com/webfile/globalimg/products/pc/xiaomi-14-pro/specs-header.png"
+      "https://cdn2.cellphones.com.vn/x/media/catalog/product/d/g/dgr77776.jpg"
     ],
     "specifications": {
       "display": "6.73\" LTPO AMOLED 120Hz",
@@ -295,7 +340,11 @@
     "reviewCount": 567,
     "inStock": true,
     "stockCount": 28,
-    "colors": ["Black", "White", "Titanium"],
+    "colors": [
+      "Black",
+      "White",
+      "Titanium"
+    ],
     "featured": true,
     "categoryId": "flagship",
     "createdAt": "2024-02-25T10:00:00Z"
@@ -310,7 +359,7 @@
     "discountPercentage": 10,
     "description": "200MP camera, 120W turbo charging, and an IP68 rating. The Redmi Note 13 Pro+ punches way above its weight class.",
     "images": [
-      "https://i01.appmifile.com/webfile/globalimg/in/cms/4A1EEB1D-7F4F-4C2B-9ED0-5ED94CE30D27.jpg"
+      "https://cdn2.fptshop.com.vn/unsafe/750x0/filters:format(webp):quality(75)/638467198545135914_xiaomi_redmi_note_13_pro_5_b98a634a0c.jpg"
     ],
     "specifications": {
       "display": "6.67\" AMOLED 120Hz",
@@ -326,7 +375,11 @@
     "reviewCount": 892,
     "inStock": true,
     "stockCount": 45,
-    "colors": ["Midnight Black", "Moonlight White", "Aurora Purple"],
+    "colors": [
+      "Midnight Black",
+      "Moonlight White",
+      "Aurora Purple"
+    ],
     "featured": false,
     "categoryId": "midrange",
     "createdAt": "2024-01-04T10:00:00Z"
@@ -339,7 +392,7 @@
     "price": 1099.99,
     "description": "The OPPO Find X7 Ultra features a revolutionary quad-camera system with dual periscope telephoto lenses, powered by the Snapdragon 8 Gen 3.",
     "images": [
-      "https://www.oppo.com/content/dam/oppo/common/mkt/v2-2/find-x7-ultra/navigation/Find-X7-Ultra-blue-mobile.png"
+      "https://cdn2.cellphones.com.vn/x/media/catalog/product/e/d/eda006276802c.jpg"
     ],
     "specifications": {
       "display": "6.82\" LTPO AMOLED 120Hz",
@@ -355,7 +408,10 @@
     "reviewCount": 234,
     "inStock": true,
     "stockCount": 15,
-    "colors": ["Ocean Blue", "Velvet Black"],
+    "colors": [
+      "Ocean Blue",
+      "Velvet Black"
+    ],
     "featured": true,
     "categoryId": "flagship",
     "createdAt": "2024-01-08T10:00:00Z"
@@ -368,7 +424,7 @@
     "price": 499.99,
     "description": "Portrait Expert camera system with 50MP main sensor and 32MP telephoto. The Reno 11 Pro captures stunning portraits.",
     "images": [
-      "https://www.oppo.com/content/dam/oppo/common/mkt/v2-2/reno11-pro/navigation/reno11-pro-pearl-white-mobile.png"
+      "https://cdn.tgdd.vn/Products/Images/42/314210/oppo-reno-11-pro-xam-thumb-600x600.jpg"
     ],
     "specifications": {
       "display": "6.7\" AMOLED 120Hz",
@@ -384,7 +440,10 @@
     "reviewCount": 345,
     "inStock": true,
     "stockCount": 34,
-    "colors": ["Pearl White", "Rock Grey"],
+    "colors": [
+      "Pearl White",
+      "Rock Grey"
+    ],
     "featured": false,
     "categoryId": "midrange",
     "createdAt": "2024-01-25T10:00:00Z"
@@ -397,7 +456,7 @@
     "price": 999.99,
     "description": "With Google AI, the Pixel 8 Pro is the smartest phone yet. Tensor G3 processor, 50MP camera, and 7 years of updates.",
     "images": [
-      "https://lh3.googleusercontent.com/ci/AP6DdP1giXiDRKkDOaCxRpnSJSFKfPQJL9gTYB_yzJg9Ql71AetRXPsN5SqRS-8J_BEbkRKCEyFPRLw=w2000-h1169"
+      "https://cdn2.cellphones.com.vn/x/media/catalog/product/g/o/google-pixel-8-pro_7_.png"
     ],
     "specifications": {
       "display": "6.7\" LTPO OLED 120Hz",
@@ -413,7 +472,11 @@
     "reviewCount": 1567,
     "inStock": true,
     "stockCount": 41,
-    "colors": ["Obsidian", "Porcelain", "Bay Blue"],
+    "colors": [
+      "Obsidian",
+      "Porcelain",
+      "Bay Blue"
+    ],
     "featured": true,
     "categoryId": "flagship",
     "createdAt": "2023-10-04T10:00:00Z"
@@ -428,7 +491,7 @@
     "discountPercentage": 13,
     "description": "The Pixel 8 is the helpful phone powered by Google AI. Tensor G3, incredible camera, and a vibrant 6.2-inch display.",
     "images": [
-      "https://lh3.googleusercontent.com/ci/AP6DdP2zJI9H5m3_LJ6LMB6lZKfZQf-AJ5LR1EaQqhQ5sLw8mVNKjjCRq2nZJ7EwBJMCmP5OmyDQOOU=w2000-h1169"
+      "https://cdn2.cellphones.com.vn/x/media/catalog/product/g/o/google_pixel_8.jpg"
     ],
     "specifications": {
       "display": "6.2\" OLED 120Hz",
@@ -444,7 +507,11 @@
     "reviewCount": 1123,
     "inStock": true,
     "stockCount": 53,
-    "colors": ["Obsidian", "Hazel", "Rose"],
+    "colors": [
+      "Obsidian",
+      "Hazel",
+      "Rose"
+    ],
     "featured": false,
     "categoryId": "midrange",
     "createdAt": "2023-10-04T10:00:00Z"
@@ -457,7 +524,7 @@
     "price": 999.99,
     "description": "A17 Pro chip, 48MP camera with 3x optical zoom, titanium design. The iPhone 15 Pro is a professional powerhouse.",
     "images": [
-      "https://store.storeimages.cdn-apple.com/4982/as-images.apple.com/is/iphone-15-pro-black-titanium-select?wid=940&hei=1112&fmt=png-alpha&.v=1693330039000"
+      "https://cdn2.fptshop.com.vn/unsafe/750x0/filters:format(webp):quality(75)/2023_9_16_638304565863318698_iphone-15-pro-trang-1.jpg"
     ],
     "specifications": {
       "display": "6.1\" Super Retina XDR OLED",
@@ -473,7 +540,12 @@
     "reviewCount": 2789,
     "inStock": true,
     "stockCount": 52,
-    "colors": ["Black Titanium", "White Titanium", "Blue Titanium", "Natural Titanium"],
+    "colors": [
+      "Black Titanium",
+      "White Titanium",
+      "Blue Titanium",
+      "Natural Titanium"
+    ],
     "featured": true,
     "categoryId": "flagship",
     "createdAt": "2024-09-12T10:00:00Z"
@@ -488,7 +560,7 @@
     "discountPercentage": 10,
     "description": "Big screen, big battery, big value. The iPhone 15 Plus brings the Dynamic Island and a 48MP camera to a larger canvas.",
     "images": [
-      "https://store.storeimages.cdn-apple.com/4982/as-images.apple.com/is/iphone-15-plus-pink-select?wid=940&hei=1112&fmt=png-alpha&.v=1693330037000"
+      "https://cdn2.fptshop.com.vn/unsafe/750x0/filters:format(webp):quality(75)/2023_9_16_638304536466753948_iphone-15-plus-den-1.jpg"
     ],
     "specifications": {
       "display": "6.7\" Super Retina XDR OLED",
@@ -504,7 +576,13 @@
     "reviewCount": 945,
     "inStock": true,
     "stockCount": 33,
-    "colors": ["Pink", "Yellow", "Green", "Blue", "Black"],
+    "colors": [
+      "Pink",
+      "Yellow",
+      "Green",
+      "Blue",
+      "Black"
+    ],
     "featured": false,
     "categoryId": "midrange",
     "createdAt": "2024-09-12T10:00:00Z"
@@ -517,7 +595,7 @@
     "price": 999.99,
     "description": "Galaxy AI with a large 6.7-inch display. The S24+ offers the perfect balance of size, performance, and intelligence.",
     "images": [
-      "https://images.samsung.com/is/image/samsung/p6pim/au/2401/gallery/au-galaxy-s24-s926-sm-s926bzbgxsa-539128327?$650_519_PNG$"
+      "https://cdn2.fptshop.com.vn/unsafe/750x0/filters:format(webp):quality(75)/638451596195816441_samsung_galaxy_s24_9_d5f8bc2f93.jpg"
     ],
     "specifications": {
       "display": "6.7\" Dynamic AMOLED 2X 120Hz",
@@ -533,7 +611,12 @@
     "reviewCount": 876,
     "inStock": true,
     "stockCount": 29,
-    "colors": ["Onyx Black", "Marble Gray", "Cobalt Violet", "Amber Yellow"],
+    "colors": [
+      "Onyx Black",
+      "Marble Gray",
+      "Cobalt Violet",
+      "Amber Yellow"
+    ],
     "featured": false,
     "categoryId": "flagship",
     "createdAt": "2024-01-17T10:00:00Z"
@@ -546,7 +629,7 @@
     "price": 699.99,
     "description": "Compact flagship with Leica optics, Snapdragon 8 Gen 3, and a stunning 6.36-inch display. The Xiaomi 14 is a photographer's dream.",
     "images": [
-      "https://i01.appmifile.com/webfile/globalimg/products/pc/xiaomi-14/specs-header.png"
+      "https://cdn2.fptshop.com.vn/unsafe/750x0/filters:format(webp):quality(75)/638461190408471346_xiaomi_14_2_906be02ba0.jpg"
     ],
     "specifications": {
       "display": "6.36\" LTPO AMOLED 120Hz",
@@ -562,7 +645,11 @@
     "reviewCount": 412,
     "inStock": true,
     "stockCount": 38,
-    "colors": ["Black", "White", "Jade Green"],
+    "colors": [
+      "Black",
+      "White",
+      "Jade Green"
+    ],
     "featured": false,
     "categoryId": "flagship",
     "createdAt": "2024-02-25T10:00:00Z"
@@ -575,7 +662,7 @@
     "price": 199.99,
     "description": "A super affordable entry into the Galaxy ecosystem. Great display, long battery life, and solid performance.",
     "images": [
-      "https://images.samsung.com/is/image/samsung/p6pim/au/2312/gallery/au-galaxy-a15-4g-sm-a155-463428?$650_519_PNG$"
+      "https://cdn2.fptshop.com.vn/unsafe/750x0/filters:format(webp):quality(75)/samsung_galaxy_a15_e27c672a0a.jpg"
     ],
     "specifications": {
       "display": "6.5\" Super AMOLED 90Hz",
@@ -591,7 +678,11 @@
     "reviewCount": 678,
     "inStock": true,
     "stockCount": 145,
-    "colors": ["Black", "Light Blue", "Yellow"],
+    "colors": [
+      "Black",
+      "Light Blue",
+      "Yellow"
+    ],
     "featured": false,
     "categoryId": "budget",
     "createdAt": "2023-12-11T10:00:00Z"
@@ -604,7 +695,8 @@
     "price": 179.99,
     "description": "An incredible value smartphone with a 90Hz display, 50MP camera, and 5000mAh battery.",
     "images": [
-      "https://i01.appmifile.com/webfile/globalimg/products/pc/redmi-12/specs-header.png"
+      "https://cdn.tgdd.vn/Products/Images/42/307245/xiaomi-redmi-12-den-1-1.jpg",
+      "https://cdn.tgdd.vn/Products/Images/42/307245/xiaomi-redmi-12-den-thumb-text-600x600.jpg"
     ],
     "specifications": {
       "display": "6.79\" IPS LCD 90Hz",
@@ -620,7 +712,11 @@
     "reviewCount": 456,
     "inStock": true,
     "stockCount": 200,
-    "colors": ["Midnight Black", "Sky Blue", "Polar Silver"],
+    "colors": [
+      "Midnight Black",
+      "Sky Blue",
+      "Polar Silver"
+    ],
     "featured": false,
     "categoryId": "budget",
     "createdAt": "2023-06-15T10:00:00Z"
@@ -635,7 +731,7 @@
     "discountPercentage": 17,
     "description": "Flagship features at a mid-range price. Tensor G2, 64MP camera, and Pixel exclusive features.",
     "images": [
-      "https://lh3.googleusercontent.com/ci/AP6DdP0Hv8SJ5B5J5X5F5Y5Z5a5b5c5d5e5f5g5h5i5j5k5l5m5n5o5p5q5r5s5t5u5v5w5x5y5z"
+      "https://cdn2.cellphones.com.vn/x/media/catalog/product/c/c/ccc_2_.jpg"
     ],
     "specifications": {
       "display": "6.1\" OLED 90Hz",
@@ -651,7 +747,12 @@
     "reviewCount": 789,
     "inStock": true,
     "stockCount": 67,
-    "colors": ["Charcoal", "Sea", "Snow", "Coral"],
+    "colors": [
+      "Charcoal",
+      "Sea",
+      "Snow",
+      "Coral"
+    ],
     "featured": false,
     "categoryId": "midrange",
     "createdAt": "2023-05-10T10:00:00Z"
@@ -664,7 +765,7 @@
     "price": 429.99,
     "description": "The powerful iPhone SE packs A15 Bionic, a great camera, and Touch ID into a compact design at an incredible price.",
     "images": [
-      "https://store.storeimages.cdn-apple.com/4982/as-images.apple.com/is/iphone-se-midnight-select?wid=940&hei=1112&fmt=png-alpha&.v=1633816222000"
+      "https://cdn2.fptshop.com.vn/unsafe/750x0/filters:format(webp):quality(75)/2022_3_9_637823948840786952_iphone-se-2022-do-1.jpg"
     ],
     "specifications": {
       "display": "4.7\" Retina HD LCD",
@@ -680,7 +781,11 @@
     "reviewCount": 1456,
     "inStock": true,
     "stockCount": 88,
-    "colors": ["Midnight", "Starlight", "Product(RED)"],
+    "colors": [
+      "Midnight",
+      "Starlight",
+      "Product(RED)"
+    ],
     "featured": false,
     "categoryId": "budget",
     "createdAt": "2022-03-08T10:00:00Z"
@@ -695,7 +800,7 @@
     "discountPercentage": 5,
     "description": "The first foldable phone from Google. Tensor G2, 7.6-inch inner display, and the best camera on a foldable.",
     "images": [
-      "https://lh3.googleusercontent.com/ci/AP6DdP0Hv8SJ5B5J5X5F5Y5Z5a5b5c5d5e5f5g5h5i5j5k5l5m5n5o5p5q5r5s5t5u5v5w5x5y5z"
+      "https://cdn2.cellphones.com.vn/x/media/catalog/product/g/o/google-pixel-fold_1_.jpg"
     ],
     "specifications": {
       "display": "7.6\" Foldable OLED 120Hz",
@@ -711,7 +816,10 @@
     "reviewCount": 345,
     "inStock": false,
     "stockCount": 0,
-    "colors": ["Obsidian", "Porcelain"],
+    "colors": [
+      "Obsidian",
+      "Porcelain"
+    ],
     "featured": false,
     "categoryId": "premium",
     "createdAt": "2023-06-27T10:00:00Z"
@@ -724,7 +832,7 @@
     "price": 799.99,
     "description": "OnePlus 12 features the Snapdragon 8 Gen 3, Hasselblad camera system, 100W charging, and a stunning 2K display.",
     "images": [
-      "https://oasis.opstatics.com/content/dam/oneplus/sites/default/files/2024-01/12-black.png"
+      "https://cdn2.cellphones.com.vn/x/media/catalog/product/o/n/oneplus-12.jpg"
     ],
     "specifications": {
       "display": "6.82\" LTPO AMOLED 120Hz",
@@ -740,7 +848,10 @@
     "reviewCount": 567,
     "inStock": true,
     "stockCount": 32,
-    "colors": ["Flowy Emerald", "Silky Black"],
+    "colors": [
+      "Flowy Emerald",
+      "Silky Black"
+    ],
     "featured": true,
     "categoryId": "flagship",
     "createdAt": "2024-01-23T10:00:00Z"
@@ -753,7 +864,7 @@
     "price": 499.99,
     "description": "Flagship performance at a mid-range price. Snapdragon 8 Gen 2, 100W charging, and a 120Hz ProXDR display.",
     "images": [
-      "https://oasis.opstatics.com/content/dam/oneplus/sites/default/files/2024-01/12r-blue.png"
+      "https://fdn2.gsmarena.com/vv/pics/oneplus/oneplus-12r-1.jpg"
     ],
     "specifications": {
       "display": "6.78\" AMOLED 120Hz",
@@ -769,7 +880,10 @@
     "reviewCount": 234,
     "inStock": true,
     "stockCount": 56,
-    "colors": ["Cool Blue", "Iron Gray"],
+    "colors": [
+      "Cool Blue",
+      "Iron Gray"
+    ],
     "featured": false,
     "categoryId": "midrange",
     "createdAt": "2024-01-23T10:00:00Z"
@@ -782,7 +896,7 @@
     "price": 249.99,
     "description": "AirPods Pro with Adaptive Audio, USB-C charging case, and up to 2x more Active Noise Cancellation.",
     "images": [
-      "https://store.storeimages.cdn-apple.com/4982/as-images.apple.com/is/MQD83?wid=940&hei=1112&fmt=png-alpha&.v=1660803982089"
+      "https://cdn2.fptshop.com.vn/unsafe/750x0/filters:format(webp):quality(75)/637988519490295517_tai_nghe_airpods_pro_2022_pin_d24f81dc86.jpg"
     ],
     "specifications": {
       "display": "N/A",
@@ -798,7 +912,10 @@
     "reviewCount": 3456,
     "inStock": true,
     "stockCount": 123,
-    "colors": ["White", "USB-C"],
+    "colors": [
+      "White",
+      "USB-C"
+    ],
     "featured": false,
     "categoryId": "accessories",
     "createdAt": "2023-09-12T10:00:00Z"
@@ -813,7 +930,7 @@
     "discountPercentage": 13,
     "description": "Hi-Fi sound with 24-bit audio, intelligent ANC, and an ergonomic, comfortable fit.",
     "images": [
-      "https://images.samsung.com/is/image/samsung/p6pim/au/2208/gallery/au-galaxy-buds2-pro-r510-sm-r510nzaaxsa-531802799?$650_519_PNG$"
+      "https://fdn2.gsmarena.com/vv/pics/samsung/samsung-galaxy-buds2-pro-1.jpg"
     ],
     "specifications": {
       "display": "N/A",
@@ -829,7 +946,11 @@
     "reviewCount": 1234,
     "inStock": true,
     "stockCount": 89,
-    "colors": ["Bora Purple", "White", "Graphite"],
+    "colors": [
+      "Bora Purple",
+      "White",
+      "Graphite"
+    ],
     "featured": false,
     "categoryId": "accessories",
     "createdAt": "2022-08-10T10:00:00Z"
@@ -842,7 +963,7 @@
     "price": 349.99,
     "description": "The Pixel Watch 2 combines Google AI with Fitbit's health expertise for your personal health and fitness companion.",
     "images": [
-      "https://lh3.googleusercontent.com/ci/AP6DdP0Hv8SJ5B5J5X5F5Y5Z5a5b5c5d5e5f5g5h5i5j5k5l5m5n5o5p5q5r5s5t5u5v5w5x5y5z"
+      "https://fdn2.gsmarena.com/vv/bigpic/google-pixel-watch-2.jpg"
     ],
     "specifications": {
       "display": "1.2\" AMOLED",
@@ -858,7 +979,11 @@
     "reviewCount": 567,
     "inStock": true,
     "stockCount": 45,
-    "colors": ["Polished Silver", "Matte Black", "Champagne Gold"],
+    "colors": [
+      "Polished Silver",
+      "Matte Black",
+      "Champagne Gold"
+    ],
     "featured": false,
     "categoryId": "accessories",
     "createdAt": "2023-10-04T10:00:00Z"
@@ -871,7 +996,7 @@
     "price": 799.99,
     "description": "The Samsung Galaxy Tab S9 with Dynamic AMOLED 2X display, IP68 rating, and the Snapdragon 8 Gen 2 processor.",
     "images": [
-      "https://images.samsung.com/is/image/samsung/p6pim/au/2307/gallery/au-galaxy-tab-s9-x710-sm-x710nzaexsa-537146781?$650_519_PNG$"
+      "https://cdn2.cellphones.com.vn/x/media/catalog/product/g/a/galaxy_tab_s9_128gb-_12.png"
     ],
     "specifications": {
       "display": "11\" Dynamic AMOLED 2X 120Hz",
@@ -887,7 +1012,10 @@
     "reviewCount": 456,
     "inStock": true,
     "stockCount": 22,
-    "colors": ["Beige", "Graphite"],
+    "colors": [
+      "Beige",
+      "Graphite"
+    ],
     "featured": false,
     "categoryId": "tablets",
     "createdAt": "2023-07-26T10:00:00Z"

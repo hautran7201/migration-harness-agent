@@ -27,6 +27,14 @@ const nextConfig: NextConfig = {
         protocol: "https",
         hostname: "oasis.opstatics.com",
       },
+      {
+        protocol: "https",
+        hostname: "cdn2.fptshop.com.vn",
+      },
+      {
+        protocol: "https",
+        hostname: "cdn2.cellphones.com.vn",
+      },
     ],
   },
 };
