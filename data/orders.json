@@ -1,0 +1,248 @@
+[
+  {
+    "id": "ORD-001",
+    "userId": "user-1",
+    "items": [
+      {
+        "productId": "apple-iphone-15-pro-max",
+        "name": "iPhone 15 Pro Max",
+        "image": "https://store.storeimages.cdn-apple.com/4982/as-images.apple.com/is/iphone-15-pro-max-black-titanium-select?wid=940&hei=1112&fmt=png-alpha&.v=1693330039000",
+        "price": 1199.99,
+        "quantity": 1,
+        "color": "Black Titanium"
+      },
+      {
+        "productId": "apple-airpods-pro-2",
+        "name": "AirPods Pro (2nd Gen)",
+        "image": "https://store.storeimages.cdn-apple.com/4982/as-images.apple.com/is/MQD83?wid=940&hei=1112&fmt=png-alpha&.v=1660803982089",
+        "price": 249.99,
+        "quantity": 1
+      }
+    ],
+    "shippingAddress": {
+      "id": "addr-1",
+      "name": "Home",
+      "street": "123 Main Street",
+      "city": "New York",
+      "state": "NY",
+      "postalCode": "10001",
+      "country": "United States",
+      "phone": "+1-555-0101",
+      "isDefault": true
+    },
+    "paymentMethod": "Credit Card (ending in 4242)",
+    "subtotal": 1449.98,
+    "tax": 116.00,
+    "shipping": 0,
+    "total": 1565.98,
+    "status": "delivered",
+    "createdAt": "2024-11-15T10:30:00Z",
+    "estimatedDelivery": "2024-11-20T10:30:00Z"
+  },
+  {
+    "id": "ORD-002",
+    "userId": "user-1",
+    "items": [
+      {
+        "productId": "samsung-galaxy-buds2-pro",
+        "name": "Samsung Galaxy Buds2 Pro",
+        "image": "https://images.samsung.com/is/image/samsung/p6pim/au/2208/gallery/au-galaxy-buds2-pro-r510-sm-r510nzaaxsa-531802799?$650_519_PNG$",
+        "price": 199.99,
+        "quantity": 1,
+        "color": "White"
+      }
+    ],
+    "shippingAddress": {
+      "id": "addr-2",
+      "name": "Work",
+      "street": "456 Business Ave",
+      "city": "New York",
+      "state": "NY",
+      "postalCode": "10002",
+      "country": "United States",
+      "phone": "+1-555-0102",
+      "isDefault": false
+    },
+    "paymentMethod": "PayPal",
+    "subtotal": 199.99,
+    "tax": 16.00,
+    "shipping": 5.99,
+    "total": 221.98,
+    "status": "shipped",
+    "createdAt": "2024-12-01T14:00:00Z",
+    "estimatedDelivery": "2024-12-06T14:00:00Z"
+  },
+  {
+    "id": "ORD-003",
+    "userId": "user-1",
+    "items": [
+      {
+        "productId": "samsung-galaxy-s24-ultra",
+        "name": "Samsung Galaxy S24 Ultra",
+        "image": "https://images.samsung.com/is/image/samsung/p6pim/au/2401/gallery/au-galaxy-s24-s928-sm-s928bztgxsa-539130477?$650_519_PNG$",
+        "price": 1299.99,
+        "quantity": 1,
+        "color": "Titanium Gray"
+      }
+    ],
+    "shippingAddress": {
+      "id": "addr-1",
+      "name": "Home",
+      "street": "123 Main Street",
+      "city": "New York",
+      "state": "NY",
+      "postalCode": "10001",
+      "country": "United States",
+      "phone": "+1-555-0101",
+      "isDefault": true
+    },
+    "paymentMethod": "Credit Card (ending in 4242)",
+    "subtotal": 1299.99,
+    "tax": 104.00,
+    "shipping": 0,
+    "total": 1403.99,
+    "status": "processing",
+    "createdAt": "2025-01-05T09:15:00Z",
+    "estimatedDelivery": "2025-01-10T09:15:00Z"
+  },
+  {
+    "id": "ORD-004",
+    "userId": "user-2",
+    "items": [
+      {
+        "productId": "google-pixel-8-pro",
+        "name": "Google Pixel 8 Pro",
+        "image": "https://lh3.googleusercontent.com/ci/AP6DdP1giXiDRKkDOaCxRpnSJSFKfPQJL9gTYB_yzJg9Ql71AetRXPsN5SqRS-8J_BEbkRKCEyFPRLw=w2000-h1169",
+        "price": 999.99,
+        "quantity": 1,
+        "color": "Obsidian"
+      },
+      {
+        "productId": "google-pixel-watch-2",
+        "name": "Google Pixel Watch 2",
+        "image": "https://lh3.googleusercontent.com/ci/AP6DdP0Hv8SJ5B5J5X5F5Y5Z5a5b5c5d5e5f5g5h5i5j5k5l5m5n5o5p5q5r5s5t5u5v5w5x5y5z",
+        "price": 349.99,
+        "quantity": 1,
+        "color": "Matte Black"
+      }
+    ],
+    "shippingAddress": {
+      "id": "addr-3",
+      "name": "Home",
+      "street": "789 Oak Lane",
+      "city": "San Francisco",
+      "state": "CA",
+      "postalCode": "94102",
+      "country": "United States",
+      "phone": "+1-555-0201",
+      "isDefault": true
+    },
+    "paymentMethod": "Apple Pay",
+    "subtotal": 1349.98,
+    "tax": 108.00,
+    "shipping": 0,
+    "total": 1457.98,
+    "status": "confirmed",
+    "createdAt": "2025-01-10T16:45:00Z",
+    "estimatedDelivery": "2025-01-15T16:45:00Z"
+  },
+  {
+    "id": "ORD-005",
+    "userId": "user-3",
+    "items": [
+      {
+        "productId": "xiaomi-14-pro",
+        "name": "Xiaomi 14 Pro",
+        "image": "https://i01.appmifile.com/webfile/globalimg/products/pc/xiaomi-14-pro/specs-header.png",
+        "price": 899.99,
+        "quantity": 1,
+        "color": "Black"
+      }
+    ],
+    "shippingAddress": {
+      "id": "addr-4",
+      "name": "Home",
+      "street": "321 Pine Road",
+      "city": "Chicago",
+      "state": "IL",
+      "postalCode": "60601",
+      "country": "United States",
+      "phone": "+1-555-0301",
+      "isDefault": true
+    },
+    "paymentMethod": "Credit Card (ending in 1111)",
+    "subtotal": 899.99,
+    "tax": 72.00,
+    "shipping": 5.99,
+    "total": 977.98,
+    "status": "pending",
+    "createdAt": "2025-01-12T11:20:00Z",
+    "estimatedDelivery": "2025-01-17T11:20:00Z"
+  },
+  {
+    "id": "ORD-006",
+    "userId": "user-1",
+    "items": [
+      {
+        "productId": "oneplus-12",
+        "name": "OnePlus 12",
+        "image": "https://oasis.opstatics.com/content/dam/oneplus/sites/default/files/2024-01/12-black.png",
+        "price": 799.99,
+        "quantity": 1,
+        "color": "Flowy Emerald"
+      }
+    ],
+    "shippingAddress": {
+      "id": "addr-1",
+      "name": "Home",
+      "street": "123 Main Street",
+      "city": "New York",
+      "state": "NY",
+      "postalCode": "10001",
+      "country": "United States",
+      "phone": "+1-555-0101",
+      "isDefault": true
+    },
+    "paymentMethod": "PayPal",
+    "subtotal": 799.99,
+    "tax": 64.00,
+    "shipping": 0,
+    "total": 863.99,
+    "status": "delivered",
+    "createdAt": "2024-10-20T08:00:00Z",
+    "estimatedDelivery": "2024-10-25T08:00:00Z"
+  },
+  {
+    "id": "ORD-007",
+    "userId": "user-2",
+    "items": [
+      {
+        "productId": "oppo-find-x7",
+        "name": "OPPO Find X7 Ultra",
+        "image": "https://www.oppo.com/content/dam/oppo/common/mkt/v2-2/find-x7-ultra/navigation/Find-X7-Ultra-blue-mobile.png",
+        "price": 1099.99,
+        "quantity": 1,
+        "color": "Ocean Blue"
+      }
+    ],
+    "shippingAddress": {
+      "id": "addr-3",
+      "name": "Home",
+      "street": "789 Oak Lane",
+      "city": "San Francisco",
+      "state": "CA",
+      "postalCode": "94102",
+      "country": "United States",
+      "phone": "+1-555-0201",
+      "isDefault": true
+    },
+    "paymentMethod": "Credit Card (ending in 5678)",
+    "subtotal": 1099.99,
+    "tax": 88.00,
+    "shipping": 0,
+    "total": 1187.99,
+    "status": "cancelled",
+    "createdAt": "2024-12-28T13:30:00Z",
+    "estimatedDelivery": "2025-01-02T13:30:00Z"
+  }
+]
