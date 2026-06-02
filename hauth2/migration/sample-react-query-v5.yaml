@@ -1,0 +1,45 @@
+# Migration Contract: React Query v3 to v5
+name: React Query v3 to v5 Migration
+library: react-query
+from: 3.39.0
+to: 5.52.2
+
+allowed_imports:
+  - "@tanstack/react-query"
+
+forbidden_imports:
+  - "react-query"
+
+allowed_packages:
+  "@tanstack/react-query": "5.52.2"
+
+breaking_changes:
+  - old: "cacheTime"
+    new: "gcTime"
+    description: "cacheTime option is renamed to gcTime"
+  - old: "useQuery(key, fn)"
+    new: "useQuery({ queryKey, queryFn })"
+    description: "useQuery now only accepts an options object"
+  - old: "useMutation(fn)"
+    new: "useMutation({ mutationFn })"
+    description: "useMutation now only accepts an options object"
+
+affected_patterns:
+  - "useQuery"
+  - "useMutation"
+  - "QueryClientProvider"
+  - "cacheTime"
+
+success_criteria:
+  - name: build
+    type: build
+    required: true
+  - name: imports
+    type: import_check
+    required: true
+
+constraints:
+  - rule: "Do not introduce any new external libraries"
+    type: forbidden
+  - rule: "Preserve all existing business logic"
+    type: required

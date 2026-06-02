@@ -1,0 +1,62 @@
+{
+    "servers": {
+        "filesystem": {
+            "command": "npx",
+            "args": [
+                "-y",
+                "@modelcontextprotocol/server-filesystem",
+                "./"
+            ]
+        },
+        "harness-terminal": {
+            "command": "npx",
+            "args": [
+                "-y",
+                "@agent-infra/mcp-server-commands@latest"
+            ],
+            "env": {
+                "ALLOWED_COMMANDS": "npm test,npm run build,pytest,docker-compose up"
+            }
+        },
+        "ui-playwright": {
+            "command": "npx",
+            "args": [
+                "-y",
+                "@playwright/mcp@latest"
+            ]
+        },
+        "web-fetch": {
+            "command": "uvx",
+            "args": [
+                "mcp-server-fetch"
+            ]
+        },
+        "state-sqlite": {
+            "command": "uvx",
+            "args": [
+                "mcp-server-sqlite",
+                "--db-path",
+                "./.harness/state.db"
+            ]
+        },
+        "grit-executor": {
+            "command": "npx",
+            "args": [
+                "-y",
+                "@agent-infra/mcp-server-commands@latest"
+            ],
+            "env": {
+                "ALLOWED_COMMANDS": "grit apply,grit check,grit list"
+            }
+        },
+        "gitnexus": {
+            "command": "npx",
+            "args": [
+                "-y",
+                "gitnexus@latest",
+                "mcp",
+                "."
+            ]
+        }
+    }
+}
